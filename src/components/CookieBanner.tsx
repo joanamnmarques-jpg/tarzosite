@@ -243,15 +243,13 @@ const CookieBanner = () => {
         </div>
 
         <p id="cookie-desc" className="mt-5 text-sm leading-relaxed text-muted-foreground">
-          Usamos cookies do Google Analytics para contar visitas e perceber como o site é usado, sem o identificar
-          pessoalmente. Pode aceitar ou rejeitar.{" "}
+          Usamos cookies do Google Analytics para contar visitas e perceber como o site é usado, sem o
+          identificar pessoalmente. Pode aceitar ou rejeitar — se rejeitar, o site continua a funcionar
+          exatamente da mesma forma.{" "}
           <Link to="/privacidade" className="text-primary underline underline-offset-4 hover:text-accent">
             Política de Privacidade
           </Link>
           .
-        </p>
-        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-          Isto ajuda-nos a melhorar o site.
         </p>
 
         <div className="mt-6 h-px bg-border/70" />
