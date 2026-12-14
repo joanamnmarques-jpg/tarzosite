@@ -1,5 +1,6 @@
 import { Facebook, Smartphone, Phone } from "lucide-react";
 import logoTarzo from "@/assets/logo-tarzo.png";
+import { openCookieSettings } from "./CookieBanner";
 import PrivacyPolicyDialog from "./PrivacyPolicyDialog";
 import TermsConditionsDialog from "./TermsConditionsDialog";
 
@@ -94,6 +95,12 @@ const Footer = () => {
             <TermsConditionsDialog>
               <button className="hover:text-primary transition-colors">Termos e Condições</button>
             </TermsConditionsDialog>
+            <button
+              className="hover:text-primary transition-colors"
+              onClick={openCookieSettings}
+            >
+              Configurações de cookies
+            </button>
           </div>
         </div>
       </div>
