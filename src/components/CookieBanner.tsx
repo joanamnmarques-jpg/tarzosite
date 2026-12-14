@@ -243,8 +243,8 @@ const CookieBanner = () => {
         </div>
 
         <p id="cookie-desc" className="mt-5 text-sm leading-relaxed text-muted-foreground">
-          Utilizamos cookies para garantir o bom funcionamento do site e melhorar a tua experiência. Podes
-          aceitar todos, rejeitar os não essenciais ou personalizar as tuas preferências.{" "}
+          Utilizamos cookies para garantir o bom funcionamento do site e melhorar a sua experiência. Pode
+          aceitar todos, rejeitar os não essenciais ou personalizar as suas preferências.{" "}
           <Link to="/privacidade" className="text-primary underline underline-offset-4 hover:text-accent">
             Política de Privacidade
           </Link>
