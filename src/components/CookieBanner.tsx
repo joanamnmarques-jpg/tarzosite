@@ -23,6 +23,8 @@ const BADGE =
 
 const CHOICE_BUTTON =
   "flex-1 rounded-lg border border-border bg-secondary px-5 py-3 text-sm font-medium text-secondary-foreground transition-colors hover:border-primary/60 hover:bg-muted";
+const ACCEPT_BUTTON =
+  "flex-1 rounded-lg bg-gradient-blue px-5 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90";
 const SAVE_BUTTON =
   "rounded-lg bg-gradient-blue px-5 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90";
 const QUIET_BUTTON =
@@ -258,7 +260,7 @@ const CookieBanner = () => {
           <button type="button" onClick={() => choose("denied")} className={CHOICE_BUTTON}>
             Rejeitar tudo
           </button>
-          <button type="button" onClick={() => choose("granted")} className={CHOICE_BUTTON}>
+          <button type="button" onClick={() => choose("granted")} className={ACCEPT_BUTTON}>
             Aceitar tudo
           </button>
         </div>
