@@ -17,7 +17,7 @@ const About = () => {
 
             <div className="space-y-6 text-muted-foreground">
               <p>
-                A TARZO é uma empresa de distribuição fundada em 2024, dedicada principalmente ao fornecimento de carvão para o setor da restauração. Atendemos empresas que dependem de um fornecimento fiável, oferecendo carvão de alta qualidade, com logística eficiente e entregas pontuais.
+                A TARZO é uma empresa portuguesa, fundada em 2024, dedicada à comercialização e distribuição de carvão vegetal para o setor da restauração. Fornecemos carvão marabú cubano e carvão nacional de sobro a restaurantes e churrasqueiras, com qualidade, proximidade e um fornecimento fiável.
               </p>
               <p>
                 Expandimos a nossa operação para incluir cebolas e batatas, garantindo aos nossos clientes uma solução prática e centralizada para produtos essenciais do dia a dia comercial. Trabalhamos com produtores selecionados e processos rigorosos de controlo de qualidade para assegurar frescura, consistência e confiança em cada entrega.
